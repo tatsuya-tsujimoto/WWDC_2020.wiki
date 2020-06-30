@@ -40,12 +40,14 @@ WWDCでは、Apple関連製品の技術説明の他、CEOらによる基調講�
 [](アイコンの大きさをカスタムしてホーム画面に設置可能)
 
 これまで専用の画面に表示されていたwidgetsは、ホーム画面に統合され、アプリアイコンと並べて閲覧できるようになります。
+
 <img src=https://media-mbst-pub-ue1.s3.amazonaws.com/creatr-uploaded-images/2020-06/2755eac0-b4af-11ea-aade-19eb8fa0e7e8 width=640>
 
 ---
 #### Picture in picture
 iPadで先に実装されていた機能。FaceTime使用中に別アプリを使用可に。Youtubeのミニウィンドウが別タブでも見られるイメージ。
 (~~動画の対応アプリは不明。発表内ではTVwidgetsのみ実演~~Safari上の動画でも可能。Youtube等でバックグラウンド再生が自由にできるように？)
+
 <img src=https://assets.media-platform.com/gizmodo/dist/images/2020/06/23/200623-0110-w1280.jpg width=640>
 
 ---
